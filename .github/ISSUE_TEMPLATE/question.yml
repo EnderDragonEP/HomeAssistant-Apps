@@ -1,0 +1,46 @@
+name: Question / help
+description: Ask a question or get help with setup and usage.
+title: "question: "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        # Home Assistant Apps question
+
+        Before creating a new question, please keep the following in mind:
+
+        - **Do not submit a duplicate question**: Search for existing questions [here](https://github.com/EnderDragonEP/HomeAssistant-Apps/issues?q=is%3Aissue+label%3Aquestion).
+        - **Read the docs first**: many setup questions are answered in the [README](https://github.com/EnderDragonEP/HomeAssistant-Apps#readme) and each app's documentation, e.g. [Mount It](https://github.com/EnderDragonEP/HomeAssistant-Apps/blob/main/mountit/DOCS.md).
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What are you trying to do, and where are you stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Settings you changed, steps you followed, docs or issues you already read.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: App and version, installation type, and Home Assistant Core / Supervisor / OS versions.
+      placeholder: Mount It 1.3.4, Home Assistant OS, Core 2026.12.1, Supervisor 2026.12.0, OS 17.0
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: Acknowledgements
+      description: Your question will be closed if you don't follow the checklist below.
+      options:
+        - label: I have checked all open and closed questions and this is not a duplicate.
+          required: true
+        - label: I have chosen an appropriate title.
+          required: true
+        - label: All requested information has been provided properly.
+          required: true
+        - label: I have read the README and documentation.
+          required: true
